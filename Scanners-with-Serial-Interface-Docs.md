@@ -1,4 +1,6 @@
-|Model     | Year | Type     | Status       | Technology     | Supported | Operation Spec |
+This page contains a table of scanners with known operation specifications that appear compatible with this library.
+
+| Model    | Year | Type     | Status       | Technology     | Supported | Operation Spec |
 | -------- | ---- | -------- | ------------ | -------------- | --------- | -------------- |
 | SC230    | 2004 | Handheld | Discontinued | Analog         | No        | [SC230_Protocol.pdf](https://www.uniden.info/download/files/SC230_Protocol.pdf) |
 | BC75XLT  | 2012 | Handheld | **Available**| Analog         | **Yes**   | [BC75XLT_Protocol.pdf](https://info.uniden.com/twiki/pub/UnidenMan4/BC75XLT/BC75XLT_Protocol.pdf) |
