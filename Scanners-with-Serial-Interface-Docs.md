@@ -1,7 +1,7 @@
 |Model     | Year | Type     | Status       | Technology     | Supported | Operation Spec |
 | -------- | ---- | -------- | ------------ | -------------- | --------- | -------------- |
 | SC230    | 2004 | Handheld | Discontinued | Analog         | No        | [SC230_Protocol.pdf](https://www.uniden.info/download/files/SC230_Protocol.pdf) |
-| BC75XLT  | 2012 | Handheld | **Available**| Analog         | No        | [BC75XLT_Protocol.pdf](https://info.uniden.com/twiki/pub/UnidenMan4/BC75XLT/BC75XLT_Protocol.pdf) |
+| BC75XLT  | 2012 | Handheld | **Available**| Analog         | **Yes**   | [BC75XLT_Protocol.pdf](https://info.uniden.com/twiki/pub/UnidenMan4/BC75XLT/BC75XLT_Protocol.pdf) |
 | BC125AT  | 2012 | Handheld | **Available**| Analog         | **Yes**   | [BC125AT_PC_Protocol_V1.01.pdf](https://info.uniden.com/twiki/pub/UnidenMan4/BC125AT/BC125AT_PC_Protocol_V1.01.pdf) |
 | BC246T   | 2004 | Handheld | Discontinued | TrunkTracker 3 | No        | [BC246T_PC_Protocol__V2.60.pdf](https://info.uniden.com/twiki/pub/UnidenMan4/BC246TFirmwareUpdate/BC246T_PC_Protocol__V2.60.pdf) |
 | BR330T   | 2005 | Handheld | Discontinued | TrunkTracker 3 | No        | [BR330T_REMOTE_COMMAND.pdf](https://www.uniden.info/download/files/BR330T_REMOTE_COMMAND.pdf) |
